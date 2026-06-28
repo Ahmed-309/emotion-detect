@@ -1,0 +1,17 @@
+# Model files
+*.h5
+*.keras
+*.pkl
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env
